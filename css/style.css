@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#wrap {
+  width: 90%;
+  margin: 0 auto;
+}
+.header {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 1;
+  background-color: salmon;
+}
+.header h1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 15%;
+  height: 150px;
+  background-color: burlywood;
+}
+.header nav {
+  position: relative;
+  width: 85%;
+  height: 80px;
+  background-color: darkorange;
+}
+.main {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+}
+section {
+  min-width: 250px;
+  height: 400px;
+  /* flex: 1; */
+  flex: 1 1 50%;
+}
+.slider-section {
+  position: relative;
+  max-width: 50%;
+  background-color: navy;
+}
+.gallery-section {
+  position: relative;
+  max-width: 25%;
+  background-color: gray;
+}
+.rankup-section {
+  position: relative;
+  max-width: 25%;
+  background-color: brown;
+}
+.latest-post-section {
+  position: relative;
+  max-width: 30%;
+  background-color: teal;
+}
+.popular-post-section {
+  position: relative;
+  max-width: 30%;
+  background-color: gold;
+}
+.banner-section {
+  position: relative;
+  max-width: 20%;
+  background-color: lightpink;
+}
+.banner-box-01 {
+  position: relative;
+  background-color: burlywood;
+}
+.banner-box-02 {
+  position: relative;
+  background-color: palegreen;
+}
+.social-section {
+  position: relative;
+  max-width: 20%;
+  background-color: sienna;
+}
+.footer {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: steelblue;
+}
+
+/* 1388px */
+@media screen and (max-width: 1388px) {
+  .latest-post-section {
+    max-width: 50%;
+  }
+  .popular-post-section {
+    max-width: 50%;
+  }
+  .banner-section {
+    max-width: 50%;
+  }
+  .social-section {
+    max-width: 50%;
+  }
+}
+
+/* 1111px */
+@media screen and (max-width: 1111px) {
+  .slider-section {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+  .gallery-section {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+  .rankup-section {
+    flex: 1 1 100%;
+    width: 100%;
+    max-width: 100%;
+  }
+}
